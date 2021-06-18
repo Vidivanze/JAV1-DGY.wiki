@@ -1,6 +1,6 @@
 # JAV1-DGY wiki!
 
-## Cynoclient
-Projet développé en Kotlin
+## Projet Cynoclient
+Développé en Kotlin, cette application est un outil d'administration pour une école cannine
 
 ## [Wireframes](https://github.com/Vidivanze/JAV1-DGY/wiki/Wireframes)
